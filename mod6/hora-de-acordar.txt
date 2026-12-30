@@ -1,0 +1,23 @@
+ALGORITMO HoraDeAcordar
+INÍCIO
+  Tocar despertador
+  ENQUANTO (estou com sono) FAÇA
+    Apertar soneca
+    Dormir mais 5 minutos
+  FIM ENQUANTO
+  Desligar despertador
+  Abrir os olhos
+  Levantar da cama
+  Tomar banho
+  Tomar café da manhã
+  Escovar os dentes
+  SE (é dia de trabalho) ENTÃO
+    Ir para o trabalho
+    Trabalhar
+    Voltar para casa
+  SENÃO
+    Descansar
+  FIM SE
+  Estudar
+  Dormir
+FIM
